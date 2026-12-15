@@ -36,8 +36,8 @@
 							</div>											
 							@enderror
 						  </div>
-						  {!! RecaptchaV3::initJs() !!}
-    						{!! RecaptchaV3::field('captcha') !!}
+						  {{-- {!! RecaptchaV3::initJs() !!}
+    						{!! RecaptchaV3::field('captcha') !!} --}}
 							  <button type="submit" class="btn btn-lg btn-block btn-primary">
 								<i class="fa fa-sign-in"></i>
 								Ingresar
